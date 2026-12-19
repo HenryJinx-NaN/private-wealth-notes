@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: a6ae33905bad9629c4ae09e6317bca2c_1a1e0d57fb7f11f1b02d525400f8a581
+    ReservedCode1: rvYBXLH2Fal6EYfgRJtxOmZStiUSs+Re73kiY0uIsxygg8r9ihhOez7HGe54F/stcVuKF4XnSAJi/ZFJLjYWpfVe9D27rsNzUptCkHQZ/NYVv8/hQ+0MKrLTxqwDLSludf273M11LLGldfYkTICVIv2k3no3hKABvEJ3oLN3GsUWiZHTmU9E5TGYVJ4=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: a6ae33905bad9629c4ae09e6317bca2c_1a1e0d57fb7f11f1b02d525400f8a581
+    ReservedCode2: rvYBXLH2Fal6EYfgRJtxOmZStiUSs+Re73kiY0uIsxygg8r9ihhOez7HGe54F/stcVuKF4XnSAJi/ZFJLjYWpfVe9D27rsNzUptCkHQZ/NYVv8/hQ+0MKrLTxqwDLSludf273M11LLGldfYkTICVIv2k3no3hKABvEJ3oLN3GsUWiZHTmU9E5TGYVJ4=
+---
+
 # 公开输出 — 基本准则
 
 本仓库所有稿件、规范与选题的撰写标准。后续新增稿件一律遵守此版。
@@ -67,3 +78,4 @@
 - 版面：大量留白，每屏不超过3段。
 - 图表：统一编号（图1、图2）+ 统一脚注格式"来源：xxx，YYYY年MM月"。
 - 每期固定元素：期号 S1E02 · 日期 · 类型标签 · 预计阅读时长。
+*（内容由AI生成，仅供参考）*

@@ -3,3 +3,6 @@
 Thumbs.db
 ~$*
 *.tmp
+
+# 本地 Git 工具遗留的中间产物
+.git-rewrite/
